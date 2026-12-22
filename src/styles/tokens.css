@@ -1,0 +1,86 @@
+/*
+ * Tokens de design. light-dark() resolve cada cor pelo color-scheme ativo:
+ * o tema segue o sistema por padrão e data-theme fixa a escolha do visitante.
+ * Os contrastes são medidos em scripts/site.test.ts.
+ */
+@font-face {
+  font-family: "Manrope";
+  src: url("fonts/manrope-latin.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light dark;
+
+  /* Superfícies e texto */
+  --color-bg: light-dark(#fafbf2, #101d17);
+  --color-surface: light-dark(#fffffb, #17271f);
+  --color-mist: light-dark(#e4eadb, #1c3026);
+  --color-deep: light-dark(#203d30, #0b1611);
+  --color-border: light-dark(#d3dbc9, #33493d);
+  --color-border-strong: light-dark(#74876c, #7d9682);
+  --color-text: light-dark(#1f2b24, #eff2e6);
+  --color-text-muted: light-dark(#4f6055, #b8c7b9);
+  --color-on-deep: #f7f8ec;
+  --color-on-deep-muted: #c6d3c2;
+
+  /* Ações */
+  --color-action: light-dark(#203d30, #c6dab4);
+  --color-action-hover: light-dark(#355641, #dae8cd);
+  --color-on-action: light-dark(#fffffb, #101d17);
+  --color-link: light-dark(#2c5040, #c6dab4);
+  --color-focus: light-dark(#203d30, #e2c37c);
+
+  /* Pigmentos das formas */
+  --tone-moss: light-dark(#45604a, #375643);
+  --tone-sage: light-dark(#8b9c85, #587262);
+  --tone-mist: light-dark(#ccd8bf, #2d473a);
+  --tone-pool: light-dark(#abc3b4, #46685a);
+  --tone-sand: light-dark(#cfba8a, #a99361);
+  --tone-beige: light-dark(#ecdfc6, #857f62);
+  --tone-stone: light-dark(#f3e9d5, #c9bd9b);
+
+  /* Tipografia */
+  --font: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --text-hero: clamp(3rem, 1.2rem + 7.6vw, 6.25rem);
+  --text-section: clamp(2rem, 1.4rem + 2.6vw, 3.5rem);
+  --text-title: clamp(1.1875rem, 1.12rem + 0.3vw, 1.375rem);
+  --text-lead: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+  --text-small: 0.9375rem;
+  --text-meta: 0.875rem;
+
+  /* Espaço, forma e movimento */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-section: clamp(4rem, 2.6rem + 5.6vw, 8rem);
+  --gutter: clamp(1.125rem, 0.4rem + 3.2vw, 4rem);
+  --content: 82rem;
+  --measure: 62ch;
+  --radius-sm: 0.625rem;
+  --radius-md: 1.25rem;
+  --radius-lg: clamp(1.5rem, 1rem + 1.6vw, 2.25rem);
+  --header-height: 4.5rem;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --fast: 160ms;
+}
+
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+.f-moss { fill: var(--tone-moss); }
+.f-sage { fill: var(--tone-sage); }
+.f-mist { fill: var(--tone-mist); }
+.f-sand { fill: var(--tone-sand); }
+.f-beige { fill: var(--tone-beige); }
+.f-stone { fill: var(--tone-stone); }
+.f-contact { fill: var(--color-deep); }
+
+.lines { fill: none; stroke: #f7f8ec; stroke-opacity: 0.3; stroke-width: 1.5; }
+.lines.on-light { stroke: #7c7350; stroke-opacity: 0.3; }
