@@ -114,6 +114,7 @@ const ICONS = {
   moon: stroke("M20 14.4A8.4 8.4 0 0 1 9.6 4a8.4 8.4 0 1 0 10.4 10.4Z"),
   menu: stroke("M4 8h16M4 16h16"),
   close: stroke("M6 6l12 12M18 6L6 18"),
+  chevron: stroke("M7 10l5 5l5-5"),
   search: stroke("M10.5 4a6.5 6.5 0 1 0 0 13a6.5 6.5 0 0 0 0-13M15.4 15.4L20 20"),
   mail: stroke("M4 6h16v12H4zM4 7l8 6l8-6"),
   file: stroke("M7 3.5h7l4 4v13H7zM14 3.5v4h4M10 12h5M10 15.5h5"),
