@@ -3,8 +3,8 @@ import type { Content } from "./types.ts";
 export const es: Content = {
   htmlLang: "es",
   meta: {
-    title: "Agnes Millie | Arquitecta de Software y Desarrolladora Full Stack",
-    description: "Portafolio de Agnes Millie, arquitecta de software y desarrolladora Full Stack: 26 proyectos de documentación digital, gestión corporativa, datos, seguridad e IA.",
+    title: "Agnes Millie | Arquitectura de Software y Desarrollo Full Stack",
+    description: "Portafolio de Agnes Millie, en arquitectura de software y desarrollo Full Stack: 26 proyectos de documentación digital, gestión corporativa, datos, seguridad e IA.",
     caseTitle: "{title} | Agnes Millie",
     imageAlt: "Formas orgánicas en tonos de verde y arena junto al nombre Agnes Millie",
   },
@@ -25,7 +25,7 @@ export const es: Content = {
   },
   hero: {
     signature: "Invernadero de Ideas",
-    role: "Arquitecta de Software & Desarrolladora Full Stack",
+    role: "Arquitectura de Software & Desarrollo Full Stack",
     position: "Arquitectura para ideas que crecen.",
     description: "Diseño soluciones digitales escalables, seguras y orientadas a resultados: plataformas corporativas, sistemas de gestión, firma electrónica y dashboards ejecutivos.",
     ctaProjects: "Explorar proyectos",
@@ -75,11 +75,11 @@ export const es: Content = {
   },
   about: {
     title: "Sobre mí",
-    lead: "Soy arquitecta de software y desarrolladora Full Stack, enfocada en transformación digital, automatización de procesos y sistemas empresariales complejos.",
+    lead: "Trabajo con arquitectura de software y desarrollo Full Stack, con foco en transformación digital, automatización de procesos y sistemas empresariales complejos.",
     paragraphs: [
       "Desarrollo software desde 2016. Empecé con aplicaciones web y modelado de bases de datos, pasé por e-commerce, gestión documental e integraciones, y hoy trabajo en liderazgo técnico y diseño de arquitecturas.",
       "A lo largo de mi carrera lideré el desarrollo de plataformas corporativas, sistemas de gestión, soluciones de firma electrónica y dashboards ejecutivos para empresas de diferentes sectores.",
-      "Trabajo para que la solución técnica acompañe la necesidad del negocio, con arquitectura limpia, seguridad de la información y atención a quienes van a usar el sistema.",
+      "Procuro que la solución técnica acompañe la necesidad del negocio, con arquitectura limpia, seguridad de la información y atención a quienes van a usar el sistema.",
     ],
     principlesTitle: "Principios de trabajo",
     principles: [
@@ -103,13 +103,13 @@ export const es: Content = {
   },
   experience: {
     title: "Experiencia profesional",
-    lead: "Trabajo como profesional autónoma. Cada etapa creció alrededor de la anterior.",
+    lead: "Trabajo por cuenta propia. Cada etapa creció alrededor de la anterior.",
     present: "presente",
     current: "Actual",
     items: {
       exp1: {
-        role: "Arquitecta de Software",
-        context: "Autónoma, en arquitectura e innovación digital",
+        role: "Arquitectura de Software",
+        context: "Trabajo autónomo en arquitectura e innovación digital",
         summary: "Liderazgo técnico en proyectos de transformación digital, diseño de arquitecturas de microservicios y desarrollo de plataformas SaaS empresariales.",
         points: [
           "Arquitectura y liderazgo técnico de proyectos corporativos",
@@ -118,8 +118,8 @@ export const es: Content = {
         ],
       },
       exp2: {
-        role: "Desarrolladora Full Stack",
-        context: "Autónoma, en sistemas web y consultoría",
+        role: "Desarrollo Full Stack",
+        context: "Trabajo autónomo en sistemas web y consultoría",
         summary: "Desarrollo de sistemas corporativos, plataformas de e-commerce y gestión documental.",
         points: [
           "Integración con APIs externas y servicios en la nube",
@@ -128,8 +128,8 @@ export const es: Content = {
         ],
       },
       exp3: {
-        role: "Desarrolladora de Software",
-        context: "Autónoma, en desarrollo web",
+        role: "Desarrollo de Software",
+        context: "Trabajo autónomo en desarrollo web",
         summary: "Desarrollo web, aplicaciones corporativas y sistemas de control.",
         points: [
           "Desarrollo y mantenimiento de aplicaciones web",
@@ -212,11 +212,9 @@ export const es: Content = {
   },
   contact: {
     title: "¿Cultivamos nuevas ideas?",
-    text: "Estoy abierta a conversar sobre arquitectura de software, desarrollo de soluciones digitales y nuevos desafíos profesionales.",
+    text: "Conversemos sobre arquitectura de software, desarrollo de soluciones digitales y nuevos desafíos profesionales.",
     availability: "Disponible para nuevos proyectos, desde Brasil, en portugués, inglés y español.",
     github: "Hablar por GitHub",
-    email: "Enviar un correo",
-    linkedin: "Conversar en LinkedIn",
     resume: "Descargar currículum",
   },
   case: {

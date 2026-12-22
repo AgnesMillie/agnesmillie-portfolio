@@ -8,8 +8,6 @@ export const profile: Profile = {
   copyrightYear: 2026,
   contact: {
     github: "https://github.com/AgnesMillie",
-    email: null,
-    linkedin: null,
     resume: null,
   },
   categories: ["docs", "web", "enterprise", "data", "security", "ai"],

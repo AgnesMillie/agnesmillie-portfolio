@@ -167,10 +167,8 @@ interface Channel {
 
 function contact(page: Page): Html {
   const { t } = page;
-  const { email, github, linkedin, resume } = profile.contact;
+  const { github, resume } = profile.contact;
   const channels: Channel[] = [
-    ...(email ? [{ href: `mailto:${email}`, icon: "mail", label: t.contact.email } as const] : []),
-    ...(linkedin ? [{ href: linkedin, icon: "linkedin", label: t.contact.linkedin, attributes: EXTERNAL } as const] : []),
     { href: github, icon: "github", label: t.contact.github, attributes: EXTERNAL },
     ...(resume ? [{ href: page.asset(resume), icon: "file", label: t.contact.resume, attributes: raw("download") } as const] : []),
   ];
@@ -201,7 +199,7 @@ export function homePage(lang: Lang): string {
       jobTitle: t.hero.role,
       description: t.about.lead,
       knowsAbout: profile.skills.map(({ id }) => t.skills.areas[id].name),
-      sameAs: [profile.contact.github, profile.contact.linkedin].filter(Boolean),
+      sameAs: [profile.contact.github],
     },
   }, html`${sections.map((section) => section(page))}`);
 }

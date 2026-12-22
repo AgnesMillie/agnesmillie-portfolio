@@ -47,6 +47,11 @@ describe("conteúdo", () => {
     }
   });
 
+  it("apresenta o perfil sem marca de gênero", () => {
+    const gendered = /arquitet[ao]\b|arquitect[ao]\b|desenvolvedora?\b|desarrolladora?\b|(profissional|profesional) aut[ôó]nom[ao]|\b(estou|estoy|sou|soy) \p{L}+[ao]\b|\b(she|he|her|his)\b/iu;
+    for (const page of pages) assert.doesNotMatch(read(page).replace(/<script src.*?<\/script>|<svg.*?<\/svg>/gs, " "), gendered, page);
+  });
+
   it("não deixa marcadores, valores vazios nem emojis no texto publicado", () => {
     for (const page of pages) {
       const text = read(page).replace(/<script.*?<\/script>|<svg.*?<\/svg>|<[^>]+>/gs, " ");

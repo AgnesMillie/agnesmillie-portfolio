@@ -1,6 +1,6 @@
 # Agnes Millie | Estufa de Ideias
 
-Portfólio profissional de Agnes Millie, Arquiteta de Software e Desenvolvedora Full Stack. Reúne 26 projetos, estudos de caso, trajetória e competências em português, inglês e espanhol.
+Portfólio profissional de Agnes Millie, com foco em arquitetura de software e desenvolvimento Full Stack. Reúne 26 projetos, estudos de caso, trajetória e competências em português, inglês e espanhol.
 
 **Site:** [agnesmillie.github.io/agnesmillie-portfolio](https://agnesmillie.github.io/agnesmillie-portfolio/)
 
@@ -80,7 +80,7 @@ docs/images/    capturas usadas neste README
 | Projetos: ano, categorias, tecnologias e ordem | `src/content/projects.ts` |
 | Textos | `src/content/pt-br.ts`, `en.ts` e `es.ts` |
 
-Uma tradução esquecida interrompe a verificação de tipos. Canais de contato com valor `null` ficam ocultos. Indicadores de resultado só podem ser cadastrados com a fonte da medição.
+Uma tradução esquecida interrompe a verificação de tipos. O contato é feito pelo perfil no GitHub. Indicadores de resultado só podem ser cadastrados com a fonte da medição.
 
 ## Testes
 

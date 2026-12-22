@@ -40,11 +40,9 @@ export interface Profile {
   readonly basePath: string;
   readonly careerStart: number;
   readonly copyrightYear: number;
-  /** null oculta o canal em todas as páginas. resume é um caminho dentro de public/. */
+  /** resume é um caminho dentro de public/; null oculta o currículo. */
   readonly contact: {
     readonly github: string;
-    readonly email: string | null;
-    readonly linkedin: string | null;
     readonly resume: string | null;
   };
   readonly categories: readonly Category[];
@@ -89,7 +87,7 @@ export interface Content {
   readonly results: Record<"title" | "lead" | "cta", string> & {
     readonly items: Record<ResultId, { readonly unit: string; readonly text: string }>;
   };
-  readonly contact: Record<"title" | "text" | "availability" | "github" | "email" | "linkedin" | "resume", string>;
+  readonly contact: Record<"title" | "text" | "availability" | "github" | "resume", string>;
   readonly case: Record<
     "breadcrumb" | "back" | "year" | "category" | "stack" | "problem" | "solution" | "role" | "modules" | "modulesNote"
     | "tech" | "scope" | "scopeText" | "related" | "result", string>;

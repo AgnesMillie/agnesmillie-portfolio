@@ -209,8 +209,6 @@ export const en: Content = {
     text: "I am open to talking about software architecture, digital product development and new professional challenges.",
     availability: "Available for new projects, based in Brazil, in Portuguese, English and Spanish.",
     github: "Reach me on GitHub",
-    email: "Send an email",
-    linkedin: "Message me on LinkedIn",
     resume: "Download résumé",
   },
   case: {
