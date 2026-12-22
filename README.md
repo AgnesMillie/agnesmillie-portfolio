@@ -1,88 +1,101 @@
-# Agnes Millie Portfolio v2.0
+# Agnes Millie | Estufa de Ideias
 
-![Status do Projeto](https://img.shields.io/badge/status-active-success.svg)
-![Licença](https://img.shields.io/badge/license-MIT-blue.svg)
+Portfólio profissional de Agnes Millie, Arquiteta de Software e Desenvolvedora Full Stack. Reúne 26 projetos, estudos de caso, trajetória e competências em português, inglês e espanhol.
 
-## 📑 Descrição
+**Site:** [agnesmillie.github.io/agnesmillie-portfolio](https://agnesmillie.github.io/agnesmillie-portfolio/)
 
-Este repositório hospeda o código-fonte da versão 2.0 do meu portfólio profissional. O projeto foi arquitetado como uma **Single Page Application (SPA)** estática, focada em demonstrar competências avançadas em **Engenharia de Frontend**, **Segurança da Informação** e **Performance Web**.
+![Página inicial no tema claro, com o nome Agnes Millie ao lado de formas orgânicas em verde, areia e bege](docs/images/inicio-claro.webp)
 
-Diferente de templates genéricos, esta aplicação foi construída do zero (Vanilla JS) para garantir controle total sobre a renderização, acessibilidade e segurança, sem a sobrecarga de frameworks desnecessários para este escopo.
+A identidade visual parte da natureza por meio de cor e forma: camadas orgânicas, curvas de nível e ondas em sálvia, musgo, areia e bege. Os gráficos são gerados por código, com semente fixa, e não dependem de bancos de imagem.
 
-**Live Demo:** [https://agnesmillie.github.io/agnesmillie-portfolio/](https://agnesmillie.github.io/agnesmillie-portfolio/)
+| Tema escuro | Projetos em destaque |
+| --- | --- |
+| ![Página inicial no tema escuro](docs/images/inicio-escuro.webp) | ![Quatro projetos em destaque em cartões verdes, areia e bege](docs/images/projetos-claro.webp) |
 
----
+| Estudo de caso | Celular, tema claro | Celular, tema escuro |
+| --- | --- | --- |
+| ![Estudo de caso da plataforma de assinatura eletrônica no tema escuro](docs/images/estudo-de-caso-escuro.webp) | <img src="docs/images/celular-claro.webp" width="220" alt="Página inicial no celular, tema claro"> | <img src="docs/images/celular-escuro.webp" width="220" alt="Estudo de caso no celular, tema escuro"> |
 
-## 🚀 Arquitetura e Decisões Técnicas
+## O que o site oferece
 
-O desenvolvimento seguiu princípios de **"Cyber-Minimalism"** e **"Security by Design"**.
+- Coleção de projetos com busca, filtro por categoria, ordenação e endereço compartilhável.
+- Quatro estudos de caso com página própria em cada idioma.
+- Três idiomas em rotas separadas: `/`, `/en/` e `/es/`.
+- Tema claro e escuro, que segue o sistema e guarda a escolha de quem visita.
+- Conteúdo completo no HTML: os 26 projetos aparecem mesmo sem JavaScript.
+- Navegação por teclado, foco visível e respeito à preferência por movimento reduzido.
 
-### 1. Hardening de Frontend & Segurança
-* **Content Security Policy (CSP):** Implementação rigorosa de cabeçalhos CSP via meta tags para mitigar riscos de ataques XSS (Cross-Site Scripting) e Injection. A política restringe as origens de scripts, estilos e fontes apenas a domínios confiáveis (Self, Google Fonts, CDN jsDelivr, GitHub API).
-* **Sanitização de Dados:** Todo conteúdo dinâmico proveniente da API do GitHub passa por tratamento para evitar injeção de HTML malicioso.
+## Tecnologias
 
-### 2. Performance & Otimização
-* **Zero-Dependency Core:** O núcleo da aplicação utiliza **Vanilla JavaScript (ES6+)**, eliminando o "bloat" de bibliotecas como jQuery ou Bootstrap.
-* **Intersection Observer API:** Implementação de "Scroll Reveals" (animações de entrada) utilizando a API nativa do navegador, garantindo alta performance na thread principal e evitando reflows desnecessários.
-* **Resource Hints:** Uso estratégico de `preconnect` para fontes externas.
+- **TypeScript** em todo o projeto: conteúdo, componentes, gráficos, geração das páginas e código do navegador.
+- **CSS** com `light-dark()`, `color-mix()`, grid e animações guiadas pela rolagem.
+- **Node.js** para gerar o site e rodar os testes, sem framework.
+- **GitHub Actions e GitHub Pages** para verificação e publicação.
 
-### 3. UX/UI Moderno
-* **Glassmorphism & Cyber-Estética:** Uso intensivo de `backdrop-filter`, variáveis CSS (Custom Properties) e transparências para criar uma interface profunda e moderna.
-* **Temas Dinâmicos:** Suporte nativo a **Dark Mode** (padrão) e Light Mode, com persistência de preferência via `localStorage`.
-* **Internacionalização (i18n):** Sistema próprio de tradução JSON-based para suporte instantâneo a Português (pt-BR), Inglês (en) e Espanhol (es).
+O site publicado não carrega nenhuma biblioteca nem recurso de terceiros. As dependências do projeto (`typescript` e `@types/node`) são usadas só no desenvolvimento.
 
----
+## Como rodar
 
-## ✨ Funcionalidades Principais
+Requer Node.js 22.18 ou mais recente.
 
-* **GitHub REST API Integration:** Consumo assíncrono da API pública do GitHub para listar repositórios automaticamente, com paginação client-side.
-* **Design Responsivo:** Layout fluido via CSS Grid e Flexbox, adaptável de dispositivos móveis a monitores ultrawide.
-* **Animação de Digitação:** Componente "Typewriter" personalizado para o Hero Section.
-* **Navegação Inteligente:** Navbar com detecção de scroll e menu mobile otimizado.
+```bash
+git clone https://github.com/AgnesMillie/agnesmillie-portfolio.git
+cd agnesmillie-portfolio
+npm ci
+npm run dev
+```
 
----
+Abra `http://localhost:4173/agnesmillie-portfolio/`.
 
-## 🛠️ Stack Tecnológico
+| Comando | Função |
+| --- | --- |
+| `npm run dev` | Gera o site e inicia o servidor local |
+| `npm run build` | Gera o site em `dist/` |
+| `npm run typecheck` | Verifica os tipos |
+| `npm test` | Testa o conteúdo de `dist/` |
+| `npm run check` | Executa tipos, geração e testes em sequência |
 
-* **Core:** HTML5 Semântico, CSS3 (CSS Variables, Flexbox/Grid), JavaScript (ESModules).
-* **Integrações:** GitHub REST API v3.
-* **Assets:** Font Awesome 6, Devicon, Google Fonts (Inter & Fira Code).
-* **Ferramentas:** Git, VS Code.
+O servidor não recarrega sozinho: depois de editar, rode `npm run build` e atualize a página.
 
----
-
-## 🚀 Executando Localmente
-
-Como o projeto é estático (client-side), não requer compiladores ou backend.
-
-1.  **Clone o repositório:**
-    ```bash
-    git clone [https://github.com/AgnesMillie/agnesmillie-portfolio.git](https://github.com/AgnesMillie/agnesmillie-portfolio.git)
-    ```
-
-2.  **Navegue até a pasta:**
-    ```bash
-    cd agnesmillie-portfolio
-    ```
-
-3.  **Execute:**
-    * Opção A: Abra o arquivo `index.html` diretamente no navegador.
-    * Opção B (Recomendado para evitar bloqueios de CORS locais): Use uma extensão como "Live Server" no VS Code ou rode um servidor simples Python:
-        ```bash
-        # Python 3
-        python -m http.server 8000
-        ```
-        Acesse `http://localhost:8000`.
-
----
-
-## 📂 Estrutura de Pastas
+## Estrutura
 
 ```text
-/
-├── assets/          # Imagens e recursos estáticos
-├── lang/            # Arquivos JSON de tradução (pt-br, en, es)
-├── index.html       # Ponto de entrada (com CSP configurada)
-├── style.css        # Estilos globais e componentes
-├── script.js        # Lógica da aplicação (i18n, API, UI)
-└── README.md        # Documentação
+src/
+  content/      textos nos três idiomas, projetos e perfil
+  components/   páginas e blocos de HTML
+  graphics/     formas orgânicas, curvas de nível, ícones e textura
+  client/       código executado no navegador
+  styles/       tokens de design e estilos
+  lib/          escape de HTML, rotas e números pseudoaleatórios
+scripts/        geração do site, servidor local e testes
+public/         fonte, ícones e imagem social
+docs/images/    capturas usadas neste README
+```
+
+## Como atualizar o conteúdo
+
+| O que mudar | Onde |
+| --- | --- |
+| Contato, currículo, experiência, competências e certificações | `src/content/profile.ts` |
+| Projetos: ano, categorias, tecnologias e ordem | `src/content/projects.ts` |
+| Textos | `src/content/pt-br.ts`, `en.ts` e `es.ts` |
+
+Uma tradução esquecida interrompe a verificação de tipos. Canais de contato com valor `null` ficam ocultos. Indicadores de resultado só podem ser cadastrados com a fonte da medição.
+
+## Testes
+
+`npm run check` confere, entre outros pontos:
+
+- presença dos 26 projetos nos três idiomas;
+- links, âncoras e arquivos internos;
+- um único título principal por página e ordem correta dos demais;
+- ausência de scripts e estilos embutidos, exigida pela política de segurança;
+- contraste das cores nos dois temas, conforme a WCAG 2.2 AA.
+
+## Publicação
+
+O fluxo em `.github/workflows/site.yml` verifica cada pull request e publica o site a cada alteração na `main`. Em **Settings > Pages**, a origem precisa estar definida como **GitHub Actions**.
+
+## Licença
+
+Código sob a [licença MIT](LICENSE). A fonte Manrope é distribuída sob a [SIL Open Font License](public/fonts/OFL-Manrope.txt).
