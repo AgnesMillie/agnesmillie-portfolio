@@ -78,7 +78,7 @@ export const en: Content = {
     lead: "I am a software architect and full stack developer focused on digital transformation, process automation and complex enterprise systems.",
     paragraphs: [
       "I have been developing software since 2016. I started with web applications and database modeling, moved through e-commerce, document management and integrations, and now work on technical leadership and architecture design.",
-      "Along the way I have led the development of corporate platforms, management systems, electronic signature solutions and executive dashboards for companies in different sectors.",
+      "My focus is on corporate platforms, management systems, electronic signature and executive dashboards.",
       "I work to keep the technical solution close to the business need, with clean architecture, information security and care for the people who will use the system.",
     ],
     principlesTitle: "Working principles",
@@ -208,7 +208,7 @@ export const en: Content = {
     title: "Shall we grow new ideas?",
     text: "I am open to talking about software architecture, digital product development and new professional challenges.",
     availability: "Available for new projects, based in Brazil, in Portuguese, English and Spanish.",
-    github: "Reach me on GitHub",
+    github: "View GitHub profile",
     resume: "Download résumé",
   },
   case: {

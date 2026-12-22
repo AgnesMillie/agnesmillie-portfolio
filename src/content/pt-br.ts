@@ -78,7 +78,7 @@ export const ptBr: Content = {
     lead: "Trabalho com arquitetura de software e desenvolvimento Full Stack, com foco em transformação digital, automação de processos e sistemas empresariais complexos.",
     paragraphs: [
       "Desenvolvo software desde 2016. Comecei em aplicações web e modelagem de bancos de dados, passei por e-commerce, gestão documental e integrações, e hoje atuo na liderança técnica e no desenho de arquiteturas.",
-      "Ao longo da carreira, liderei o desenvolvimento de plataformas corporativas, sistemas de gestão, soluções de assinatura eletrônica e dashboards executivos para empresas de diferentes segmentos.",
+      "Meu foco está em plataformas corporativas, sistemas de gestão, assinatura eletrônica e dashboards executivos.",
       "Cuido para que a solução técnica acompanhe a necessidade do negócio, com arquitetura limpa, segurança da informação e atenção a quem vai usar o sistema.",
     ],
     principlesTitle: "Princípios de trabalho",
@@ -208,7 +208,7 @@ export const ptBr: Content = {
     title: "Que tal cultivar novas ideias?",
     text: "Vamos conversar sobre arquitetura de software, desenvolvimento de soluções digitais e novos desafios profissionais.",
     availability: "Disponível para novos projetos, a partir do Brasil, em português, inglês e espanhol.",
-    github: "Falar pelo GitHub",
+    github: "Ver perfil no GitHub",
     resume: "Baixar currículo",
   },
   case: {
