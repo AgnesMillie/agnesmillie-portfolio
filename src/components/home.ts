@@ -79,7 +79,7 @@ function collection(page: Page): Html {
 ${sectionHead("collection-title", c)}
 <form class="toolbar" role="search" hidden data-count-one="${c.countOne}" data-count-many="${c.countMany}" data-count-shown="${c.countShown}">
 <div class="field"><label for="q">${c.searchLabel}</label><div class="search-box">${icon("search")}<input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="${c.searchHint}"></div></div>
-<div class="field"><label for="sort">${c.sortLabel}</label><select id="sort"><option value="relevance">${c.sortRelevance}</option><option value="recent">${c.sortRecent}</option><option value="name">${c.sortName}</option></select></div>
+<div class="field"><label for="sort">${c.sortLabel}</label><div class="select-box"><select id="sort"><option value="relevance">${c.sortRelevance}</option><option value="recent">${c.sortRecent}</option><option value="name">${c.sortName}</option></select>${icon("chevron")}</div></div>
 <fieldset class="filters"><legend>${c.filterLabel}</legend>
 ${filter("all", c.all, projects.length)}${profile.categories.map((id) => filter(id, page.t.categories[id], countByCategory(id)))}</fieldset>
 </form>
@@ -142,9 +142,11 @@ ${sectionHead("skills-title", t.skills)}
 </div></section>`;
 }
 
-const education = ({ t }: Page): Html => html`<section class="section" id="certifications" aria-labelledby="certifications-title" data-section><div class="wrap">
-${sectionHead("certifications-title", t.education)}
-<ul class="credentials">${profile.certifications.map(({ name, issuer, year, credentialUrl }) => html`<li><h3 lang="en">${name}</h3><p>${issuer}</p><time datetime="${year}">${year}</time>${credentialUrl && html`<a class="text-link" href="${credentialUrl}" ${EXTERNAL}>${t.education.credential}<span class="sr-only">: ${name}</span></a>`}</li>
+const education = ({ t }: Page): Html => html`<section class="section" id="development" aria-labelledby="development-title" data-section>
+<span class="anchor" id="certifications"></span>
+<div class="wrap">
+${sectionHead("development-title", t.education)}
+<ul class="topics">${t.education.topics.map(({ name, text }) => html`<li><h3>${name}</h3><p>${text}</p></li>
 `)}</ul>
 </div></section>`;
 

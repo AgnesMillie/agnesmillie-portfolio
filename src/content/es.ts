@@ -16,7 +16,7 @@ export const es: Content = {
     about: "Sobre mí",
     experience: "Experiencia",
     skills: "Competencias",
-    education: "Formación",
+    education: "Estudios",
     contact: "Contacto",
     menu: "Menú",
     language: "Idioma",
@@ -103,13 +103,13 @@ export const es: Content = {
   },
   experience: {
     title: "Experiencia profesional",
-    lead: "Cada etapa creció alrededor de la anterior.",
+    lead: "Trabajo como profesional autónoma. Cada etapa creció alrededor de la anterior.",
     present: "presente",
-    current: "Cargo actual",
+    current: "Actual",
     items: {
       exp1: {
-        role: "Arquitecta de Software Senior",
-        context: "Tecnología e innovación digital",
+        role: "Arquitecta de Software",
+        context: "Autónoma, en arquitectura e innovación digital",
         summary: "Liderazgo técnico en proyectos de transformación digital, diseño de arquitecturas de microservicios y desarrollo de plataformas SaaS empresariales.",
         points: [
           "Arquitectura y liderazgo técnico de proyectos corporativos",
@@ -119,8 +119,8 @@ export const es: Content = {
       },
       exp2: {
         role: "Desarrolladora Full Stack",
-        context: "Software house y consultoría",
-        summary: "Desarrollo de sistemas corporativos, plataformas de e-commerce y gestión documental para clientes de diferentes sectores.",
+        context: "Autónoma, en sistemas web y consultoría",
+        summary: "Desarrollo de sistemas corporativos, plataformas de e-commerce y gestión documental.",
         points: [
           "Integración con APIs externas y servicios en la nube",
           "Plataformas de e-commerce, del catálogo al pago",
@@ -129,7 +129,7 @@ export const es: Content = {
       },
       exp3: {
         role: "Desarrolladora de Software",
-        context: "Empresa de tecnología",
+        context: "Autónoma, en desarrollo web",
         summary: "Desarrollo web, aplicaciones corporativas y sistemas de control.",
         points: [
           "Desarrollo y mantenimiento de aplicaciones web",
@@ -177,9 +177,15 @@ export const es: Content = {
     },
   },
   education: {
-    title: "Certificaciones y desarrollo profesional",
-    lead: "Estudio continuo en nube, infraestructura, seguridad y gestión ágil.",
-    credential: "Ver credencial",
+    title: "Desarrollo profesional",
+    lead: "Los temas que estudio de forma continua.",
+    topics: [
+      { name: "Arquitectura en la nube", text: "Diseño de soluciones en AWS y Google Cloud." },
+      { name: "Infraestructura", text: "Contenedores y orquestación con Docker y Kubernetes." },
+      { name: "Seguridad de la información", text: "Fundamentos de ciberseguridad y protección de datos." },
+      { name: "Desarrollo backend", text: "Aplicaciones y APIs en Node.js." },
+      { name: "Gestión ágil", text: "Organización del trabajo con Scrum y Kanban." },
+    ],
   },
   results: {
     title: "Resultados y logros",

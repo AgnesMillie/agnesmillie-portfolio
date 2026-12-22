@@ -51,12 +51,6 @@ export interface Profile {
   readonly experience: readonly { readonly id: ExperienceId; readonly from: number; readonly to: number | null }[];
   /** Termos são nomes próprios ou chaves traduzidas ({ term }). */
   readonly skills: readonly { readonly id: SkillArea; readonly items: readonly (string | { readonly term: SkillTerm })[] }[];
-  readonly certifications: readonly {
-    readonly name: string;
-    readonly issuer: string;
-    readonly year: number;
-    readonly credentialUrl: string | null;
-  }[];
   readonly results: readonly ResultId[];
 }
 
@@ -91,7 +85,7 @@ export interface Content {
     readonly areas: Record<SkillArea, NamedText>;
     readonly terms: Record<SkillTerm, string>;
   };
-  readonly education: Record<"title" | "lead" | "credential", string>;
+  readonly education: Record<"title" | "lead", string> & { readonly topics: readonly NamedText[] };
   readonly results: Record<"title" | "lead" | "cta", string> & {
     readonly items: Record<ResultId, { readonly unit: string; readonly text: string }>;
   };

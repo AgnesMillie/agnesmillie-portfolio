@@ -59,7 +59,7 @@ ${jsonLd && html`<script type="application/ld+json">${raw(JSON.stringify(jsonLd)
 
 const NAV: readonly (readonly [key: keyof Content["nav"], section: string])[] = [
   ["home", "hero"], ["projects", "projects"], ["about", "about"], ["experience", "experience"],
-  ["skills", "skills"], ["education", "certifications"], ["contact", "contact"],
+  ["skills", "skills"], ["education", "development"], ["contact", "contact"],
 ];
 
 const navItems = (page: Page, items = NAV): Html[] =>

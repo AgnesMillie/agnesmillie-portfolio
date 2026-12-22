@@ -16,7 +16,7 @@ export const en: Content = {
     about: "About",
     experience: "Experience",
     skills: "Skills",
-    education: "Education",
+    education: "Learning",
     contact: "Contact",
     menu: "Menu",
     language: "Language",
@@ -103,13 +103,13 @@ export const en: Content = {
   },
   experience: {
     title: "Professional experience",
-    lead: "Each stage grew around the one before it.",
+    lead: "I work as an independent professional. Each stage grew around the one before it.",
     present: "present",
-    current: "Current role",
+    current: "Current",
     items: {
       exp1: {
-        role: "Senior Software Architect",
-        context: "Technology and digital innovation",
+        role: "Software Architect",
+        context: "Self-employed, in architecture and digital innovation",
         summary: "Technical leadership in digital transformation projects, microservices architecture design and development of enterprise SaaS platforms.",
         points: [
           "Architecture and technical leadership of corporate projects",
@@ -119,8 +119,8 @@ export const en: Content = {
       },
       exp2: {
         role: "Full Stack Developer",
-        context: "Software house and consulting",
-        summary: "Development of corporate systems, e-commerce platforms and document management for clients in different sectors.",
+        context: "Self-employed, in web systems and consulting",
+        summary: "Development of corporate systems, e-commerce platforms and document management.",
         points: [
           "Integration with external APIs and cloud services",
           "E-commerce platforms, from catalog to payment",
@@ -129,7 +129,7 @@ export const en: Content = {
       },
       exp3: {
         role: "Software Developer",
-        context: "Technology company",
+        context: "Self-employed, in web development",
         summary: "Web development, corporate applications and control systems.",
         points: [
           "Development and maintenance of web applications",
@@ -171,9 +171,15 @@ export const en: Content = {
     },
   },
   education: {
-    title: "Certifications and professional development",
-    lead: "Ongoing study in cloud, infrastructure, security and agile management.",
-    credential: "View credential",
+    title: "Professional development",
+    lead: "The subjects I keep studying.",
+    topics: [
+      { name: "Cloud architecture", text: "Solution design on AWS and Google Cloud." },
+      { name: "Infrastructure", text: "Containers and orchestration with Docker and Kubernetes." },
+      { name: "Information security", text: "Fundamentals of cybersecurity and data protection." },
+      { name: "Backend development", text: "Applications and APIs in Node.js." },
+      { name: "Agile management", text: "Organizing work with Scrum and Kanban." },
+    ],
   },
   results: {
     title: "Results and achievements",

@@ -76,7 +76,7 @@ docs/images/    capturas usadas neste README
 
 | O que mudar | Onde |
 | --- | --- |
-| Contato, currículo, experiência, competências e certificações | `src/content/profile.ts` |
+| Contato, currículo, períodos de experiência e competências | `src/content/profile.ts` |
 | Projetos: ano, categorias, tecnologias e ordem | `src/content/projects.ts` |
 | Textos | `src/content/pt-br.ts`, `en.ts` e `es.ts` |
 

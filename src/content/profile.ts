@@ -28,13 +28,5 @@ export const profile: Profile = {
     { id: "ai", items: ["Machine Learning", "LLMs", "RPA", { term: "automation" }, { term: "analysis" }, "Business Intelligence"] },
     { id: "leadership", items: ["Tech Leadership", "Code Review", "TDD", "Scrum", "Kanban", "Agile"] },
   ],
-  certifications: [
-    { name: "AWS Certified Solutions Architect", issuer: "Amazon Web Services", year: 2023, credentialUrl: null },
-    { name: "Google Cloud Professional Architect", issuer: "Google Cloud", year: 2022, credentialUrl: null },
-    { name: "Certified Kubernetes Administrator", issuer: "CNCF", year: 2022, credentialUrl: null },
-    { name: "Cybersecurity Fundamentals", issuer: "IBM", year: 2021, credentialUrl: null },
-    { name: "Node.js Application Developer", issuer: "OpenJS Foundation", year: 2021, credentialUrl: null },
-    { name: "Scrum Master Certified", issuer: "Scrum Alliance", year: 2020, credentialUrl: null },
-  ],
   results: ["docs", "enterprise", "data", "ai"],
 };
